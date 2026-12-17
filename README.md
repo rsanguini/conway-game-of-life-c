@@ -202,8 +202,7 @@ A estrutura proposta para a organização do repositório é:
 jogo-da-vida-conway/
 │
 ├── src/
-│   ├── main.c
-│   └── jogo.exe
+│   └── main.c
 │
 ├── LICENSE
 ├── README.md
@@ -241,22 +240,38 @@ O fluxo geral do programa pode ser resumido nas seguintes etapas:
 
 # Como Compilar e Executar
 
-A compilação e a execução da versão original ainda precisam ser verificadas em um ambiente de desenvolvimento compatível.
+## Requisitos
 
-O código utiliza operações de terminal que podem variar conforme o sistema operacional, além de funções de pausa e entrada de teclado que podem exigir bibliotecas específicas.
+- Windows (o programa usa a biblioteca `conio.h`)
+- Compilador GCC (por exemplo, MinGW-w64)
 
-Após a revisão da portabilidade, as instruções definitivas de compilação serão adicionadas aqui.
+## Compilação e execução
 
-### Compilação planejada
-
-Após a separação dos arquivos e a verificação das dependências, a compilação com GCC poderá seguir um formato semelhante a:
+Na pasta raiz do projeto, execute:
 
 ```bash
-gcc -Iinclude src/main.c src/tabuleiro.c src/logica.c -o jogo-da-vida
+gcc src/main.c -o jogo.exe
+.\jogo.exe
 ```
 
-Esse comando é uma referência para a estrutura modular planejada. Ele não deve ser considerado validado até que os arquivos estejam separados e o programa seja compilado com sucesso.
+## Como jogar
 
+1. Na tela inicial, digite `1` para começar. Qualquer outro número encerra o programa.
+2. Informe quantas gerações deseja simular, de **1 a 99**.
+3. Acompanhe a evolução do tabuleiro, atualizado a cada 2 segundos.
+4. Ao final, pressione uma tecla para ver o histórico das gerações e o total de células vivas e mortas.
+5. Escolha `1` para jogar novamente ou outro número para sair.
+
+## Entendendo o tabuleiro
+
+O tabuleiro tem 10 × 10 células e começa preenchido aleatoriamente.
+
+| Símbolo | Significado |
+|:---:|---|
+| `V` | Célula viva |
+| `-` | Célula morta |
+
+Você não precisa posicionar as células: basta escolher o número de gerações e observar como os padrões surgem, mudam ou desaparecem.
 ---
 
 # Limitações Conhecidas
