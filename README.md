@@ -257,14 +257,6 @@ gcc -Iinclude src/main.c src/tabuleiro.c src/logica.c -o jogo-da-vida
 
 Esse comando é uma referência para a estrutura modular planejada. Ele não deve ser considerado validado até que os arquivos estejam separados e o programa seja compilado com sucesso.
 
-### Compilação pelo arquivo "jogo.exe"
-
-Entre na pasta src/ dentro do repositório, clique no arquivo jogo.exe, no canto superior direito você clicará nos três pontinhos e depois em download. Basta escolher onde baixar o arquivo no seu computador e dar um duplo clique nele.
-
-```bash
-src/  ->  jogo.exe  ->  Três pontinhos  -> Download  ->  Escolhe onde baixar  ->  Duplo clique no arquivo  ->  Aproeitar o jogo
-``` 
-
 ---
 
 # Limitações Conhecidas
