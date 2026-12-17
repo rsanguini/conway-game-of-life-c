@@ -140,11 +140,17 @@ int main() {
 
     // Inicializa o tabuleiro
     inicializarTabuleiro(tabuleiroAtual);
+    copiarTabuleiro(tabuleiroAtual, historico[0]); // guarda a geracao inicial no historico
 
     // Pede ao usuário o número de gerações
     system("cls");
-    printf("\n\n\n\t\tDigite o numero de geracoes para serem simuladas: ");
-    scanf("%d", &geracoes);
+    printf("\n\n\n\t\tDigite o numero de geracoes para serem simuladas (1 a 99): ");
+    while (scanf("%d", &geracoes) != 1 || geracoes < 1 || geracoes > 99) {
+        int ch;
+        while ((ch = getchar()) != '\n' && ch != EOF); // descarta a entrada invalida
+        if (ch == EOF) exit(0);
+        printf("\t\tValor invalido. Digite um numero de 1 a 99: ");
+    }
 
     // Imprime a geraçâo inicial
     limparTela();
